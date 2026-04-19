@@ -1,5 +1,5 @@
 %--------------------------------------------------
-% CV Sergio Ortiz - v2 (Two-column + photo + tags)
+% CV Sergio Ortiz - v1.0.0 (Two-column + photo + tags)
 %--------------------------------------------------
 \documentclass[a4paper,10pt]{article}
 
@@ -91,7 +91,8 @@
 % --- NAME ---
 \begin{center}
   {\color{white}\large\bfseries Sergio Ortiz}\par\vspace{3pt}
-  {\color{accent}\scriptsize DevOps · SDET · QA Automation}
+  {\color{accent}\small\bfseries DevOps Engineer}\par\vspace{1pt}
+  {\color{muted}\scriptsize SDET · QA Automation · SRE}
 \end{center}
 \vspace{5pt}
 {\color{muted}\rule{\linewidth}{0.3pt}}\par
@@ -110,24 +111,34 @@
 
 % --- SKILLS ---
 \shead{Skills}
-\stag{SDET} \stag{DevOps} \stag{SRE}\par\vspace{3pt}
-\stag{Terraform} \stag{Kubernetes}\par\vspace{3pt}
-\stag{AWS} \stag{CloudWatch}\par\vspace{3pt}
-\stag{GitHub Actions}\par\vspace{3pt}
-\stag{ArgoCD} \stag{Helm}\par\vspace{3pt}
-\stag{Prometheus} \stag{Grafana}\par\vspace{3pt}
-\stag{Loki} \stag{Thanos}\par\vspace{3pt}
-\stag{Appium} \stag{Selenium}\par\vspace{3pt}
-\stag{XCTest} \stag{JUnit}\par\vspace{3pt}
-\stag{Postman} \stag{MITMProxy}\par\vspace{3pt}
-\stag{Python} \stag{Swift} \stag{Go}\par\vspace{3pt}
-\stag{Java} \stag{SQL} \stag{Solidity}\par\vspace{3pt}
-\stag{Firebase} \stag{CI/CD} \stag{Git}\par
+{\color{accent}\tiny\bfseries DEVOPS \& SRE}\par\vspace{2pt}
+\stag{Terraform} \stag{Kubernetes} \stag{AWS}\par\vspace{2pt}
+\stag{CloudWatch} \stag{EKS} \stag{Karpenter}\par\vspace{2pt}
+\stag{GitHub Actions} \stag{ArgoCD}\par\vspace{2pt}
+\stag{Helm} \stag{CI/CD} \stag{IaC}\par\vspace{2pt}
+\stag{Prometheus} \stag{Grafana}\par\vspace{2pt}
+\stag{Loki} \stag{Thanos}\par\vspace{5pt}
 
-% --- CERTIFICATION ---
-\shead{Certification}
-{\color{white}\scriptsize\bfseries AWS Solutions Architect}\par
-{\color{muted}\scriptsize Associate · Credly verified}\par
+{\color{accent}\tiny\bfseries SDET \& QA AUTOMATION}\par\vspace{2pt}
+\stag{Appium} \stag{Selenium}\par\vspace{2pt}
+\stag{XCTest} \stag{JUnit}\par\vspace{2pt}
+\stag{Postman} \stag{MITMProxy}\par\vspace{5pt}
+
+{\color{accent}\tiny\bfseries LANGUAGES \& TOOLS}\par\vspace{2pt}
+\stag{Python} \stag{Go} \stag{Swift}\par\vspace{2pt}
+\stag{Java} \stag{SQL} \stag{Solidity}\par\vspace{2pt}
+\stag{Firebase} \stag{Git}\par
+
+% --- CERTIFICATIONS ---
+\shead{Certifications}
+{\color{white}\scriptsize\bfseries\href{https://www.credly.com/badges/f62ba792-5d8e-43ae-9e41-663611f86cb0/linked_in_profile}{AWS Solutions Architect}}\par
+{\color{muted}\scriptsize Associate · AWS · Credly}\par\vspace{4pt}
+{\color{white}\scriptsize\bfseries\href{https://catalog-education.oracle.com/ords/certview/sharebadge?id=E19C64E22FB95EC777A2AFAC7D5394B5D410146749D120D1D2CCB1CF3FD6E3F1}{OCI DevOps Professional}}\par
+{\color{muted}\scriptsize Oracle Cloud · 2025}\par\vspace{4pt}
+{\color{white}\scriptsize\bfseries\href{https://catalog-education.oracle.com/ords/certview/sharebadge?id=458FF08D0507FCFDD8FDC0B5E49BF05D50ADE48F6503E74F776104A1D9A1618F}{OCI Architect Associate}}\par
+{\color{muted}\scriptsize Oracle Cloud · 2025}\par\vspace{4pt}
+{\color{white}\scriptsize\bfseries\href{https://catalog-education.oracle.com/ords/certview/sharebadge?id=FD3BB4F644B136DA77A75033B546DB0E03E39F7063F989625ABC61890B9D9F7E}{Oracle AI Autonomous DB}}\par
+{\color{muted}\scriptsize Professional · Oracle · 2025}\par
 
 % --- LANGUAGES ---
 \shead{Languages}
@@ -138,9 +149,10 @@
 
 % --- INTERESTS ---
 \shead{Interests}
-\stag{Cloud} \stag{Go} \stag{DevOps}\par\vspace{3pt}
-\stag{QA Automation} \stag{CI/CD}\par\vspace{3pt}
-\stag{SRE} \stag{Python}\par
+\stag{DevOps} \stag{SRE} \stag{Cloud}\par\vspace{3pt}
+\stag{GitOps} \stag{IaC} \stag{CI/CD}\par\vspace{3pt}
+\stag{Observability} \stag{FinOps}\par\vspace{3pt}
+\stag{Platform Eng.} \stag{Go}\par
 
 \end{minipage}
 \end{leftcolumn}
@@ -154,10 +166,11 @@
 
 % --- SUMMARY ---
 \mainsec{Summary}
-{\small Professional with more than 5 years of experience in DevOps, SRE, SDET, and
-QA Automation. Proactive, dynamic, and collaborative, with a strong focus on scalable
-solutions and continuous improvement. Passionate about Cloud Computing and always
-seeking to design and optimize innovative architectures.}
+{\small \textbf{DevOps \& SRE Engineer} with 5+ years of experience designing and
+operating cloud-native infrastructure on AWS. Hands-on expertise in Kubernetes (EKS),
+Terraform, GitOps (ArgoCD), and full observability stacks. Background in SDET and
+QA Automation adds a quality-first mindset to every pipeline and platform. Driven
+by a passion for scalable, reliable architectures and continuous improvement.}
 
 % --- WORK EXPERIENCE ---
 \mainsec{Work Experience}
